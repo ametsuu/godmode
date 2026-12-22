@@ -10,6 +10,15 @@ jobs:
         with:
           java-version: '25'
           distribution: 'microsoft'
+      - name: restore folders
+        run: |
+          P=com/example/godmode
+          mkdir -p gradle/wrapper src/main/java/$P src/client/java/$P/client src/main/resources/assets/godmode/lang
+          mv gradle-wrapper.jar gradle-wrapper.properties gradle/wrapper/
+          mv GodMode.java TogglePayload.java src/main/java/$P/
+          mv GodModeClient.java src/client/java/$P/client/
+          mv fabric.mod.json src/main/resources/
+          mv en_us.json ru_ru.json src/main/resources/assets/godmode/lang/
       - run: chmod +x ./gradlew
       - run: ./gradlew build
       - uses: actions/upload-artifact@v7
