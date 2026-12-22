@@ -1,0 +1,8 @@
+{
+  "key.category.godmode.main": "God Mode",
+  "key.godmode.toggle": "Включить/выключить бессмертие",
+  "message.godmode.on": "§aБессмертие включено",
+  "message.godmode.off": "§cБессмертие выключено",
+  "message.godmode.denied": "§cНужны права оператора",
+  "message.godmode.no_server": "§cНа сервере не установлен мод God Mode"
+}

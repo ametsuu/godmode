@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "godmode",
+  "version": "${version}",
+  "name": "God Mode",
+  "description": "Неуязвимость и бессмертие по клавише Insert",
+  "license": "CC0-1.0",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.godmode.GodMode"],
+    "client": ["com.example.godmode.client.GodModeClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

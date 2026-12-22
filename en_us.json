@@ -1,0 +1,8 @@
+{
+  "key.category.godmode.main": "God Mode",
+  "key.godmode.toggle": "Toggle immortality",
+  "message.godmode.on": "§aImmortality ON",
+  "message.godmode.off": "§cImmortality OFF",
+  "message.godmode.denied": "§cOperator permission required",
+  "message.godmode.no_server": "§cThe server doesn't have God Mode installed"
+}
